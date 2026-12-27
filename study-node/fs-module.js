@@ -31,6 +31,11 @@ fs.writeFile('nj-new.txt', 'hey I am new ', (err) => {
     })
 })
 
+//but we shhould never be using this
+// fs.writeFileSync
+
+//we were confused which one would execute first
+
 fs.appendFile('nj.txt', 'hello hello hello', (err) => {
 
 });
